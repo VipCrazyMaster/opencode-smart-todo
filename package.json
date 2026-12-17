@@ -1,0 +1,30 @@
+{
+  "name": "opencode-smart-todo",
+  "version": "0.1.0",
+  "description": "OpenCode TUI sidebar Todo list with collapse, full expansion and auto-hide after all tasks finish",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "files": [
+    "tui.tsx",
+    "todo.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "sidebar",
+    "todo"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VipCrazyMaster/opencode-smart-todo.git"
+  },
+  "homepage": "https://github.com/VipCrazyMaster/opencode-smart-todo#readme",
+  "bugs": {
+    "url": "https://github.com/VipCrazyMaster/opencode-smart-todo/issues"
+  }
+}
