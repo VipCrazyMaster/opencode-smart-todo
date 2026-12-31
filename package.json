@@ -21,10 +21,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/VipCrazyMaster/opencode-smart-todo.git"
+    "url": "git+https://github.com/VipCrazyMaster/opencode-plugin-suite.git",
+    "directory": "packages/smart-todo"
   },
-  "homepage": "https://github.com/VipCrazyMaster/opencode-smart-todo#readme",
+  "homepage": "https://github.com/VipCrazyMaster/opencode-plugin-suite/tree/main/packages/smart-todo#readme",
   "bugs": {
-    "url": "https://github.com/VipCrazyMaster/opencode-smart-todo/issues"
+    "url": "https://github.com/VipCrazyMaster/opencode-plugin-suite/issues"
   }
 }

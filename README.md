@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **已迁移 / Moved:** 本仓库已停止维护并归档，后续开发、发布与问题反馈统一迁移到 [opencode-plugin-suite](https://github.com/VipCrazyMaster/opencode-plugin-suite) 的 `packages/smart-todo`。
+> This repository is retired and archived; active development moved to [https://github.com/VipCrazyMaster/opencode-plugin-suite](https://github.com/VipCrazyMaster/opencode-plugin-suite) under `packages/smart-todo`.
+
 # opencode-smart-todo
 
 OpenCode 2.x TUI 本地插件：在侧边栏显示当前会话的 Todo 列表，带完成进度、折叠/展开与**全部完成后自动隐藏**；展开时完整显示全部任务，不做条数/高度裁剪，也不新增插件专用滚动条。
